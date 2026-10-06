@@ -54,7 +54,6 @@
             // TODO 6: convert the string "3.14" into a double, storing the
             //         result in a new variable.
             double newPi = Convert.ToDouble(3.14);
-          Console.WriteLine(newPi);
 
 
 
