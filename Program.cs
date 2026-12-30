@@ -72,6 +72,93 @@
             Console.WriteLine($"char  = {chara}     (type: char)");
             Console.WriteLine($"bool  = {bolValue}     (type: bool)");
 
+            // ---- Task 4: arrays and Array methods ----
+            int[] numbers = { 42, 7, 19, 3, 88 };
+
+            // TODO 8: print the numbers in their original order on one
+            //         line, separated by commas.
+            Console.WriteLine(string.Join(", ", numbers));
+            // TODO 9: sort them ascending with Array.Sort, then print the
+            //         line again.
+            Array.Sort(numbers);
+            Console.WriteLine(string.Join(", ", numbers));
+
+
+            // TODO 10: reverse them with Array.Reverse, then print again.
+            Array.Reverse(numbers);
+            Console.WriteLine(string.Join(", ", numbers));
+
+            // TODO 11: print each element on its own line using a for loop,
+            //          showing the index as well as the value.
+            for(int i=0; i < numbers.Length; i++)
+      {
+          System.Console.WriteLine($"[{i}] = {numbers[i]}");
+      }
+
+            // TODO 12: use Array.IndexOf to find the position of 19 and
+            //          print it. Then look up 100 and print that too.
+            System.Console.WriteLine(Array.IndexOf(numbers,19));
+            System.Console.WriteLine(Array.IndexOf(numbers, 100));
+
+       // ---- Task 5: DateTime and TimeSpan ----
+            DateTime birthDate = new DateTime(2004, 3, 15);
+
+            // TODO 13: declare a DateTime holding the current date and time,
+            //          called today.
+            DateTime today = DateTime.Now;
+            // TODO 14: subtract birthDate from today. The result is a
+            //          TimeSpan — name it ageSpan.
+            //          Subtracting two DateTimes gives you a TimeSpan, so
+            //          there is nothing to convert explicitly.
+            TimeSpan ageSpan = today - birthDate;
+
+            // TODO 15: work out the age in whole years from the TimeSpan and
+            //          store it in an int called years.
+            //          ageSpan.TotalDays / 365.25 gives a decimal number of
+            //          years — cast it to int to drop the fraction.
+            int years = (int)(ageSpan.TotalDays / 365.25);
+
+            // TODO 16: print your birth date, today's date, your age in
+            //          years, and your birth date plus 10 days.
+            Console.WriteLine($"Birth Date: {birthDate:dd/MM/yyyy}");
+            Console.WriteLine($"Today's Date: {today:dd/MM/yyyy}");
+            Console.WriteLine($"Age: {years} years");
+            Console.WriteLine($"Birth Date + 10 days: {birthDate.AddDays(10):dd/MM/yyyy}");
+            // ---- Task 6: List<T> and Dictionary<K,V> ----
+            List<string> fruits = new() { "Apple", "Mango", "Banana" };
+            foreach (string fruit in fruits)
+            {
+                Console.WriteLine(fruit);
+            }
+
+            // TODO 17: add one more fruit to the end of the list.
+            fruits.Add("Orange");
+
+            // TODO 18: remove one fruit from the list.
+            fruits.Remove("Mango");
+            // TODO 19: print every remaining fruit on its own line using a
+            //          foreach loop.
+            foreach (string fruit in fruits)
+            {
+                Console.WriteLine(fruit);
+            }
+
+            // TODO 20: declare a Dictionary<int, string> called byId whose
+            //          keys are 1, 2 and 3 and whose values are fruit names.
+            Dictionary<int, string> byId = new()
+            {
+                { 1, "Apple" },
+                { 2, "Mango" },
+                { 3, "Banana" }
+            };
+            // TODO 21: add a fourth entry, then print every key-value pair
+            //          using a foreach loop over the dictionary.
+            byId.Add(4, "Orange");
+
+            foreach (KeyValuePair<int, string> item in byId)
+            {
+                Console.WriteLine($"ID: {item.Key}, Fruit: {item.Value}");
+            }
 
         }
     }

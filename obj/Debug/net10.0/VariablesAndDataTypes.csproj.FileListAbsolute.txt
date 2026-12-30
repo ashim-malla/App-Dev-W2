@@ -12,3 +12,4 @@ C:\Users\Win 10\Desktop\3rd Year\App Dev\Week 2\VariablesAndDataTypes\obj\Debug\
 C:\Users\Win 10\Desktop\3rd Year\App Dev\Week 2\VariablesAndDataTypes\obj\Debug\net10.0\VariablesAndDataTypes.pdb
 C:\Users\Win 10\Desktop\3rd Year\App Dev\Week 2\VariablesAndDataTypes\obj\Debug\net10.0\VariablesAndDataTypes.genruntimeconfig.cache
 C:\Users\Win 10\Desktop\3rd Year\App Dev\Week 2\VariablesAndDataTypes\obj\Debug\net10.0\ref\VariablesAndDataTypes.dll
+C:\Users\Win 10\Desktop\3rd Year\App Dev\Week 2\VariablesAndDataTypes\obj\Debug\net10.0\VariablesAndDataTypes.sourcelink.json
